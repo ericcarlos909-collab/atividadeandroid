@@ -1,0 +1,9 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="16dp">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Menu Principal" android:textSize="22sp" android:layout_marginBottom="20dp" />
+    <Button android:id="@+id/btnConvidados" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Lista de Convidados" android:layout_marginBottom="10dp" />
+    <Button android:id="@+id/btnGastos" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Controle de Gastos" android:layout_marginBottom="10dp" />
+    <Button android:id="@+id/btnCalculo" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Cálculo de Comes e Bebes" />
+</LinearLayout>
